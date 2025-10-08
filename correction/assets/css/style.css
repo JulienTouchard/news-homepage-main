@@ -1,0 +1,173 @@
+@font-face {
+    font-family: "inter";
+    src: url("../fonts/static/Inter-Regular.ttf");
+}
+
+* {
+    font-family: "inter", serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    --core-width: 90vw;
+    --Soft-orange: hsl(35, 77%, 62%);
+    --Soft-red: hsl(5, 85%, 63%);
+    --Off-white: hsl(36, 100%, 99%) ;
+    --Grayish-blue: hsl(233, 8%, 79%);
+    --Dark-grayish-blue: hsl(236, 13%, 42%);
+    --Very-dark-blue: hsl(240, 100%, 5%);
+}
+
+img {
+    width: 100%;
+    vertical-align: bottom;
+}
+
+/* HEADER */
+header {
+    width: var(--core-width);
+    margin: 0 auto;
+}
+
+header nav {
+    padding: 1rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header ul {
+    display: none;
+}
+
+/* ALL SECTIONS */
+section {
+    width: var(--core-width);
+    margin: 0 auto;
+}
+
+/* .breacktext{
+    display: none;
+} */
+/* SECTION BRIGHT */
+h1,
+h1~div {
+    margin: .5rem 0;
+}
+#bright p{
+    line-height: 1.6rem;
+}
+.red-btn {
+    background-color: var(--Soft-red);
+    border: none;
+    padding: 1.5rem 2.5rem;
+    margin: 1rem 0;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: .2rem;
+    text-transform: uppercase;
+}
+/* SECTION NEWS */
+#news{
+    width: var(--core-width);
+    margin: 2rem auto;
+    background-color: var(--Very-dark-blue);
+    padding: 1rem;
+}
+#news h2{
+    color: var(--Soft-orange);
+    margin-bottom: 2rem;
+}
+#news h3{
+    margin-bottom: 1rem;
+    color: var(--Off-white);
+}
+#news p{
+    margin-bottom: 1.5rem;
+    line-height: 1.6rem;
+    color: var(--Dark-grayish-blue);
+}
+.card-new:not(:last-child){ 
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--Dark-grayish-blue)
+}
+/* SECTION EXEMPLES */
+#exemples{
+    width: var(--core-width);
+    margin: 0 auto;;
+}
+#exemples>div{
+    display: flex;
+
+    margin: 2rem 0;
+
+}
+#exemples>div>div:first-child{
+    width: 30%;
+}
+#exemples>div>div:last-child{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#exemples>div>div:last-child{
+    padding-left: 1.5rem;
+}
+#exemples h2{
+    color: var(--Grayish-blue);
+    margin-bottom: .5rem;
+}
+#exemples h3{
+    margin-bottom: .5rem;
+    font-size: .8rem;
+    font-weight: 900;
+}
+#exemples p{
+    color: var(--Dark-grayish-blue);
+    font-size: .8rem;
+}
+@media screen and (min-width:576px) {
+    header{
+        width: 80vw;
+
+    }
+    #burger{
+        display: none;
+    }
+    header ul{
+        display: flex;
+        list-style-type: none;
+    }
+    header li{
+        padding: 1rem 0 1rem 1rem;
+        color: var(--Dark-grayish-blue);
+    }
+
+    main{
+        display: flex;
+        flex-wrap: wrap;
+        width: 80vw;
+        margin: 0 auto;
+    }
+    #bright {
+        width: 64.16%;
+        margin-right: .5%;
+    }
+    #bright img{
+        content: url("../images/image-web-3-desktop.jpg");
+    }
+    #news {
+        width: 33.33%;
+        margin: 0;
+        margin-left: 2%;
+    }
+    #exemples{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    #exemples>div{
+        width: 33.33%;
+    }
+
+}
